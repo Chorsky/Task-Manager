@@ -35,6 +35,7 @@ O sistema é composto por uma **API RESTful** em **.NET 8 (C#)** seguindo os pri
    cd SEU-REPOSITORIO
 
 2. Suba a infraestrutura usando o Docker:    
+    ```bash
     docker compose up -d --build
 
 3. Verifique se a API está rodando acessando o Swagger:
