@@ -1,6 +1,6 @@
 # Task Manager 
 
-O sistema é composto por uma **API RESTful** em **.NET 8 (C#)** seguindo os princípios da **Clean Architecture**, e um **Frontend** responsivo construído com **HTML, CSS (Bootstrap 5) e JavaScript puro (Vanilla JS)**.
+O sistema é composto por uma **API RESTful** em **.NET 8 (C#)** seguindo os princípios da **Clean Architecture**, e um **Frontend** construído com **HTML, CSS e JavaScript puro**.
 
 ## Tecnologias e Ferramentas Utilizadas
 
@@ -11,8 +11,8 @@ O sistema é composto por uma **API RESTful** em **.NET 8 (C#)** seguindo os pri
 
 **Frontend:**
 * HTML5 & CSS3
-* Bootstrap 5 (Estilização e Componentes UI via CDN)
-* Vanilla JavaScript (Consumo da API via Fetch)
+* Bootstrap 5
+* JavaScript (Consumo da API via Fetch)
 
 **Infraestrutura e Banco de Dados:**
 * SQL Server 
@@ -31,7 +31,7 @@ O sistema é composto por uma **API RESTful** em **.NET 8 (C#)** seguindo os pri
 ### Passo 1: Iniciar o Backend (API + Banco de Dados)
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
+   git clone [https://github.com/Chorsky/Task-Manager.git]
    cd SEU-REPOSITORIO
 
 2. Suba a infraestrutura usando o Docker:    
@@ -47,3 +47,8 @@ O sistema é composto por uma **API RESTful** em **.NET 8 (C#)** seguindo os pri
 3. Instale a extensão Live Server (se ainda não possuir).
 4. Navegue até a pasta /frontend, clique com o botão direito no arquivo index.html e selecione "Open with Live Server".
 5. O navegador abrirá automaticamente a interface do sistema pronta para uso, conectada ao banco de dados.
+
+
+### Video de apresentação do projeto
+  ```bash
+  https://www.loom.com/share/dc17cfbdde8e4784b4b3291edbe41d2c
