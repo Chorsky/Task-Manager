@@ -6,7 +6,7 @@ services:
     container_name: taskmanager_db
     environment:
       - ACCEPT_EULA=Y
-      - MSSQL_SA_PASSWORD=SuaSenhaForte!2024 # O SQL Server exige senhas complexas
+      - MSSQL_SA_PASSWORD=SenhaMuitoForte1234
     ports:
       - "1433:1433"
     volumes:
@@ -19,9 +19,9 @@ services:
     container_name: taskmanager_api
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
-      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=TaskDb;User Id=sa;Password=SuaSenhaForte!2024;TrustServerCertificate=True;
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=TaskDb;User Id=sa;Password=SenhaMuitoForte1234;TrustServerCertificate=True;
     ports:
-      - "8080:8080" # Mapeia a porta 8080 do Windows para a porta 8080 do contêiner
+      - "8080:8080"
     depends_on:
       - sqlserver
 
